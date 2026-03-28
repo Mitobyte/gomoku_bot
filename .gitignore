@@ -4,3 +4,4 @@ games/
 __pycache__/
 *.pyc
 .env
+.gstack/
